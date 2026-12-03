@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cheapfly"
+version = "0.1.0"
+description = "Cheapfly: voli lowbudget veri + trucchi onesti, tutto in locale"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+cheapfly = "cheapfly.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["pc"]
+include = ["cheapfly*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
