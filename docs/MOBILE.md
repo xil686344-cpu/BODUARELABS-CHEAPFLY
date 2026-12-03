@@ -1,18 +1,9 @@
-# CHEAPFLY — note mobile
+# Mobile - CHEAPFLY
 
-Android e iOS fanno la vera chiamata al FareFinder Ryanair (stesso endpoint
-del PC, `providers.ryanair_anywhere`, niente chiavi, niente account).
-
-## Android (Android Studio)
-
-1. Apri `android/`, lascia scaricare Gradle (serve rete per le dipendenze).
-2. Collega un telefono, premi Run, concedi nulla di speciale.
-3. Scrivi MIL, premi il pulsante: arrivano le mete reali o un errore onesto.
-
-## iOS (Xcode 15+, iOS 17+)
-
-1. Crea un progetto e trascina `Cheapfly/*.swift` (serve `NSAppTransportSecurity`
-   default: l'endpoint è HTTPS, nessun settaggio).
-2. Esegui su iPhone vero (il simulatore va bene per provare, ma la prova
-   vera è in 4G, non in Wi-Fi ufficio).
-3. Senza rete o se Ryanair cambia l'API: messaggio chiaro, mai liste finte.
+IT:
+- Android: APK NON e in git (prodotto di build): Actions > build-apk > Artifacts > scarica, copia sul telefono e installa (sideload ditta).
+- iOS: IPA vera solo con firma Apple (Xcode + tuo Apple ID gratis 7 giorni, o Developer account). Senza firma non si installa su iPhone veri (regola Apple).
+EN:
+- Android: APK is NOT in git: Actions > build-apk > Artifacts.
+- iOS: real IPA requires your Apple signing.
+BoduareLabs (c)
